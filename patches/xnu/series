@@ -1,0 +1,3 @@
+# MSM8998 目前不需要 SoC 级 XNU 补丁：GIC、generic timer、SMMU 与 PMIC 走的是
+# arch 与 os profile 已有的补丁，板级差异由设备 DTS 与包内驱动承担。
+# 需要新增 SoC 补丁时，按行写相对本目录的路径，顺序即应用顺序。

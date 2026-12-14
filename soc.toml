@@ -1,0 +1,14 @@
+schema_version = 2
+
+[soc]
+name = "msm8998"
+description = "Qualcomm Snapdragon 835 (MSM8998): 4x Kryo 280 (2x 2.45 GHz + 2x 1.9 GHz), Adreno 540, GICv3, ARM generic timer at 19.2 MHz"
+# 共享硬件数据的来源：chiron 原厂 DTB（qcom,msm-id 0x124/0x20001, MSM 8998 v2.1）。
+# dts/msm8998-v2.1.dtsi 就是该 DTB 的 dtc 反编译结果（由 tools/regenerate-dtsi.sh 现生成），
+# 用 dtc 编回去与归一化原 DTB 逐字节相同（设备仓库的 scripts/verify-dts.sh 会重跑这个比对）。
+# 这份树自带全部下游 dtsi，所以 chiron.dts 不需要再 include 任何厂商文件。
+source_repository = "chiron stock DTB (runtime.dtb) → dtc -I dtb -O dts"
+source_revision = "MSM 8998 v2.1, qcom,msm-id 0x124/0x20001, board-id 0x20/0x0"
+
+[components]
+include = ["ArmCpu", "ArmDTPlatform"]
