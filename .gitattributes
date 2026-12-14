@@ -1,0 +1,5 @@
+# 一律 LF：这些仓库里的 .sh 要在 WSL / Linux / macOS runner 上直接执行
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
